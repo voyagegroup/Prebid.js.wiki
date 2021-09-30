@@ -8,6 +8,6 @@ https://github.com/voyagegroup/Prebid.js
 
 ## ブランチ運用方針
 
-* `master`: 本家 `master` と同じHEADを示す（更新が追いついていない場合もあるので、その場合は本家のmaster/HEADに追従する）
+* `master`: 本家 `master` と同じHEADを示す（更新が追いついていない場合もあるので、その場合は本家のmasterに追従する）
 
 
